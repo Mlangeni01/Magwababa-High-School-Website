@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Welcome - Magwababa High School</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .welcome-logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background: linear-gradient(90deg, #e3f0ff 0%, #f8fbff 100%);
+        }
+        .welcome-logo {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 24px;
+            box-shadow: 0 4px 32px rgba(0,51,102,0.18);
+            background: #fff;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .welcome-logo:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 48px rgba(0,51,102,0.22);
+        }
+        .welcome-text {
+            margin-top: 2rem;
+            font-size: 1.3rem;
+            color: #003366;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-logo-container">
+        <a href="index.html">
+            <img src="OIP (1).webp" alt="Magwababa High School Logo" class="welcome-logo">
+        </a>
+        <div class="welcome-text">Click the logo to enter the site</div>
+    </div>
+</body>
+</html>
